@@ -169,15 +169,17 @@ Para usar os clientes web, abra os arquivos diretamente no navegador com a API r
 O projeto conta apenas com o teste de contexto gerado automaticamente pelo Spring Initializr (`contextLoads`), que verifica se a aplicação inicializa sem erros.
 
 ```bash
-# Rodar os testes
-mvn test
+# Linux/macOS
+./mvnw test
+
+# Windows
+mvnw.cmd test
 ```
 
 ## ▶️ Como Executar
 
 **Pré-requisitos**
 - Java 22+
-- Maven 3.8+
 
 **1. Clone o repositório**
 ```bash
@@ -187,7 +189,11 @@ cd GestaoDeProdutosSpringBoot
 
 **2. Execute a aplicação**
 ```bash
-mvn spring-boot:run
+# Linux/macOS
+./mvnw spring-boot:run
+
+# Windows
+mvnw.cmd spring-boot:run
 ```
 
 A API estará disponível em `http://localhost:8080/produtos`.
